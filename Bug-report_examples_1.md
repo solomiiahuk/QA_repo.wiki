@@ -27,13 +27,7 @@ Steps to reproduce:
 4. Pull button "load file".
 
 Actual result:
-1. Chat is opened.
-2. Possibility to pull chosen file is available.
-3. Chosen JPG file is displayed.
-4. On 90% loading file is crashed.
+On 90% loading file is crashed.
 
 Expected result:
-1. Chat is opened.
-2. Possibility to pull chosen file is available.
-3. Chosen JPG file is displayed.
-4. File is downloaded.
+Chosen JPG file is downloaded.
