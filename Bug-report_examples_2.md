@@ -10,7 +10,7 @@ Assignee: Vladyslav
 
 Priority: P1 High
 
-Severity: Blocker
+Severity: S1 Blocker
 
 Environment: Model of device - XMI Redmi Note 9 ProOS - Android 11 RKQ1. 200826.002 .
 
