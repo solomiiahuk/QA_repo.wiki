@@ -7,7 +7,7 @@ Priority: High
 
 Pre-condition: Open site url
 
-Steps of reproduce:
+Steps:
 
 1. Press button "registration".
 2. Fill in required fields.
