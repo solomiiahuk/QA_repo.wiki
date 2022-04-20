@@ -12,6 +12,7 @@ Steps of reproduce:
 1. Press button "registration".
 2. Fill in required fields.
 3. Pull button "register".
+
 Expected result:
 1. Field of registration is opened.
 2. Valid fields are filled in.
