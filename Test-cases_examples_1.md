@@ -1,6 +1,7 @@
 ![image](https://user-images.githubusercontent.com/103425737/164242504-bca2daa4-4be2-4d63-b97e-25d9724e8b69.png)
 
 Registration of new user (positive)
+
 Author: Solomiia
 
 Priority: High
