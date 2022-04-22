@@ -10,7 +10,7 @@ Assignee: Petro.
 
 Priority: P1 High.
 
-Severity: S2 Major.
+Severity: S2 Medium.
 
 Environment: Web browser - Google Chrome 95.0; OS - Windows 10.
 
