@@ -12,22 +12,20 @@ Priority: P1 High
 
 Severity: S1 Blocker
 
-Environment: Model of device - XMI Redmi Note 9 ProOS - Android 11 RKQ1. 200826.002 .
+Environment: OS - Android 11; iOS 15, iOS 14.
 
 Summary:
-App * doesn't open in phone after loading.
-
-Description: After pressing button "open app" in play market is displayed message "API error" and loading app * is not available.
+App * doesn't open home page after launching.
 
 Pre-condition:
 Switch on internet connection in phone's settings.
 
 Steps to reproduce:
-1. Open play market and write in search line name app * .
-2. Press button "download app".
-3. Pull button "open app".
+1. Open app * .
+2. Press button "launch app".
+3. Pull button "open app" on the first home page.
 
-Actual result: App is not displayed.
+Actual result: App is not opened.
 
 Expected result: App is available for opening.
 
