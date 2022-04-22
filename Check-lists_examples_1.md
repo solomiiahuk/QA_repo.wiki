@@ -10,7 +10,6 @@ Registration and personal profile     Google Chrome 86.0
 4. Add address
 5. Change address
 6. Delete address
-
 7. Functional of control sending out
 8. Book hotel room
 9. Choose date of trip in the hotel
