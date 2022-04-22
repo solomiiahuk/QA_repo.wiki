@@ -10,7 +10,7 @@ Assignee: Petro
 
 Priority: P1 High
 
-Severity: Critical
+Severity: Major
 
 Environment: Web browser - Mozilla Firefox 72.0.2; OS - Windows 10.
 
