@@ -17,12 +17,9 @@ Environment: OS - Android 11; iOS 15, iOS 14.
 Summary:
 App * is not launched after loading .
 
-Pre-condition:
-Switch on wifi connection in phone's settings.
-
 Steps to reproduce:
 1. Download and install app * .
-2. Press  "launch app".
+2. Launch app.
 3. Check "open app" on the home screeen after loading.
 
 Actual result: Home screen is not showed also app * frozen.
