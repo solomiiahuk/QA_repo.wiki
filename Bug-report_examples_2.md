@@ -22,7 +22,7 @@ Steps to reproduce:
 2. Launch app.
 3. Check "open app" on the home screeen after loading.
 
-Actual result: Home screen is not showed also app * frozen.
+Actual result: Home screen is not showed. App is * frozen.
 
 Expected result: App is launched and home screen is displayed. 
 
